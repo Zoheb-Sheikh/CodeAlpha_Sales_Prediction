@@ -1,0 +1,4 @@
+Model,Cross_Validation_MAE
+Random Forest,0.6151407001563246
+Linear Regression,1.2161858723543297
+Decision Tree,1.4365716389241205
